@@ -11,12 +11,16 @@
 ### 1. Adaptive Glassmorphic Dashboard & Real-Time Telemetry
 Pemantauan menyeluruh kondisi perangkat secara *real-time*: beban per-core CPU, penggunaan RAM & ZRAM/Swap, penyimpanan & pembersih *junk/cache*, suhu & voltase baterai, hingga kualitas sinyal seluler 4G/5G (**RSRP, RSRQ, SINR, RSSI**) lengkap dengan dukungan penuh tema **Dark Mode** & **Light Mode**.
 
+| Dark Mode | Light Mode |
+| :---: | :---: |
+| ![AWD OS Overview Dark](docs/screenshots/dashboard-overview-dark.png) | ![AWD OS Overview Light](docs/screenshots/dashboard-overview-light.png) |
 
 ---
 
 ### 2. ZenGoBox & Box For Root — Built-in Transparent Proxy Engine
 Manajer *tunneling* terintegrasi yang mendukung core **sing-box** dan **Mihomo/Clash** dengan pemilihan mode *routing* otomatis (**Hybrid eBPF cgroup2 / TPROXY / Redirect**), konverter akun instan (VLESS, VMess, Trojan, Shadowsocks, Hysteria2, TUIC) ke grup multi-region, *per-app proxy* (blacklist/whitelist), editor YAML/JSON bawaan, serta terminal log langsung.
 
+![ZenGoBox Transparent Proxy](docs/screenshots/zengobox-proxy.png)
 
 ---
 
@@ -26,6 +30,7 @@ Manajer *tunneling* terintegrasi yang mendukung core **sing-box** dan **Mihomo/C
 - Kontrol sentuh, *mouse wheel scroll*, input *keyboard* PC, *clipboard paste* teks ke HP, dan overlay statistik nyata (FPS, bitrate, resolusi, *frame drop*).
 - Mode **Layar HP Mati** (*physical panel power-off* via `SurfaceControl`) untuk menghemat baterai & menjaga suhu perangkat tetap dingin saat *mirroring* panjang.
 
+![Scrcpy Web Mirroring](docs/screenshots/scrcpy-mirroring.jpg)
 
 ---
 
@@ -34,13 +39,18 @@ Terintegrasi dengan modul pendamping LSPosed **AWD SoftAp** untuk memodifikasi j
 - Ubah **SSID & Password Hotspot** serta kustomisasi **IP Gateway** per antarmuka (`WiFi 192.168.8.1`, USB, Bluetooth, Ethernet) secara instan.
 - **Data & Bandwidth Limiter (`tc` HTB QoS)**: batasi kecepatan *download/upload* secara global maupun spesifik per perangkat klien yang terhubung.
 
+![Wireless Hotspot & Bandwidth Limiter](docs/screenshots/wireless-hotspot.png)
 
 ---
 
 ### 5. Dual-Pane Advanced File Manager & Web Terminal
 Pengelola berkas sistem (*root* & penyimpanan internal) berpanel ganda (*dual-pane*) dengan navigasi *breadcrumb*, manajemen izin berkas (`chmod`), ekstraksi arsip (`.zip`, `.tar.gz`), **CodeMirror Editor** terintegrasi, serta **Web Terminal (`xterm.js` PTY + `tmux`)** penuh langsung di browser.
 
+![Dual-Pane File Manager](docs/screenshots/file-manager.png)
 
+| CPU & Thermal Telemetry | Web Terminal (`xterm.js` PTY) |
+| :---: | :---: |
+| ![CPU & Thermal Monitor](docs/screenshots/cpu-monitor.png) | ![Web Terminal](docs/screenshots/web-terminal.png) |
 
 ---
 
